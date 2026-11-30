@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wasib — Pharmacy Student, Manarat International University</title>
+<meta name="description" content="Wasib is a Bachelor of Pharmacy student at Manarat International University, Dhaka, with interests in pharmaceutical research, drug discovery and biomedical science.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f8f6; --surface:#ffffff; --ink:#13201b; --muted:#5a6b64; --line:#d9e2dd;
+  --accent:#0d6b59; --accent-soft:#e1f1ec;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1613;--surface:#151f1b;--ink:#e8f0ec;--muted:#98aaa2;--line:#25332d;--accent:#5fd0b6;--accent-soft:#17302a}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
+h2{font-size:clamp(1.9rem,4vw,2.5rem);margin-bottom:.4rem}
+h3{font-size:1.25rem}
+p{margin:.5rem 0}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;height:58px}
+.brand{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav::-webkit-scrollbar{display:none}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+
+/* hero */
+.hero{padding:72px 0 48px;display:grid;grid-template-columns:1fr 220px;gap:48px;align-items:center}
+.role{color:var(--accent);font-weight:600;margin:0 0 10px}
+.hero h1{font-size:clamp(3rem,9vw,5.5rem);letter-spacing:-.02em}
+.lede{font-family:var(--serif);font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.4;margin:18px 0 24px;max-width:30ch}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn.primary:hover{color:var(--bg);opacity:.9}
+.portrait{width:220px;aspect-ratio:4/5;border-radius:120px 120px 16px 16px;background:var(--accent-soft);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;font-family:var(--serif);font-size:4rem;color:var(--accent)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 15%;display:block}
+
+/* facts strip */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.facts div{padding:20px 18px 20px 0}
+.facts b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:500}
+.facts span{color:var(--muted);font-size:.9rem}
+
+section{padding:72px 0 8px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:56ch}
+.about{max-width:62ch}
+
+/* timeline (education is a real sequence) */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 30px 26px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.timeline li.now::before{background:var(--accent)}
+.timeline time{font-weight:600;color:var(--accent);font-size:.9rem}
+.timeline p{color:var(--muted);margin:2px 0}
+
+/* lists */
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.chips li{padding:8px 16px;border-radius:999px;background:var(--accent-soft);font-weight:500;font-size:.95rem}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:12px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row p{color:var(--muted);margin:0}
+.row small{display:block;margin-top:6px;color:var(--accent);font-weight:600;font-size:.85rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px}
+.cols .item{padding:16px 0;border-bottom:1px solid var(--line)}
+.cols h3{font-size:1.1rem}
+.cols p{color:var(--muted);font-size:.95rem}
+.goal{margin-top:28px;padding:26px;border-radius:16px;background:var(--accent-soft);font-family:var(--serif);font-size:1.3rem;line-height:1.45}
+
+/* contact */
+.contact a.big{font-family:var(--serif);font-size:clamp(1.5rem,5vw,2.4rem);word-break:break-word}
+footer{margin-top:80px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media (max-width:720px){
+  body{font-size:16px}
+  .hero{grid-template-columns:1fr;padding-top:40px;gap:28px}
+  .portrait{width:150px;order:-1}
+  .facts{grid-template-columns:1fr 1fr}
+  .row,.cols{grid-template-columns:1fr}
+  .nav{gap:14px}
+  .brand{font-size:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Wasib</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#research">Research</a>
+      <a href="#beyond">Beyond class</a>
+      <a href="#goals">Goals</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="role">Pharmacy student, Manarat International University</p>
+        <h1>Wasib</h1>
+        <p class="lede">I want to understand how medicines work, and help discover better ones.</p>
+        <div class="links">
+          <a class="btn primary" href="mailto:awasib104@gmail.com">Email me</a>
+          <a class="btn" href="tel:01819031591">01819031591</a>
+          <a class="btn" href="https://www.facebook.com/share/18e8j7ZvCG/" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn" href="#research">Research interests</a>
+        </div>
+      </div>
+      <div class="portrait" aria-label="Portrait of Wasib">
+        <img src="images/portrait.jpg" alt="Portrait of Wasib" onerror="this.remove()">
+        
+      </div>
+    </div>
+
+    <div class="facts">
+      <div><b>B.Pharm</b><span>Degree, 2025 to now</span></div>
+      <div><b>Pharmacy</b><span>Department</span></div>
+      <div><b>Manarat</b><span>International University</span></div>
+      <div><b>Dhaka</b><span>Bangladesh</span></div>
+    </div>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <p>I am an undergraduate pharmacy student at Manarat International University in Dhaka. I am drawn to pharmaceutical research, drug discovery and biomedical science, and I like learning by reading, writing and debating.</p>
+        <p>I enjoy exploring new ideas, presenting my work and building the skills to contribute to pharmaceutical science. My goal is to become a research scientist and study abroad.</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p class="sub">From school to a pharmacy degree.</p>
+      <ol class="timeline">
+        <li class="now">
+          <time>2025 to present</time>
+          <h3>Bachelor of Pharmacy (B.Pharm)</h3>
+          <p>Department of Pharmacy, Manarat International University, Dhaka</p>
+        </li>
+        <li>
+          <time>HSC</time>
+          <h3>Higher Secondary Certificate</h3>
+          <p>Govt. Mohammadpur Model School and College, Dhaka. Science group.</p>
+        </li>
+        <li>
+          <time>SSC</time>
+          <h3>Secondary School Certificate</h3>
+          <p>Model Academy, Dhaka. Science group.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="sub">Built through study and activities.</p>
+      <ul class="chips">
+        <li>Communication</li>
+        <li>Teamwork</li>
+        <li>Critical thinking</li>
+        <li>Problem solving</li>
+        <li>Research</li>
+        <li>Computer skills</li>
+        <li>Story writing</li>
+        <li>Debating</li>
+      </ul>
+    </section>
+
+    <section id="research">
+      <h2>Research interests</h2>
+      <p class="sub">The fields I am exploring and want to pursue.</p>
+      <div class="rows">
+        <div class="row"><h3>Pharmaceutical research</h3><div><p>How drugs act and how therapies are designed.</p><small>Pharmaceutical science</small></div></div>
+        <div class="row"><h3>Drug discovery and development</h3><div><p>Finding and developing new drugs for better treatment outcomes.</p><small>Drug development</small></div></div>
+        <div class="row"><h3>Biomedical science</h3><div><p>Understanding disease and health at the molecular level.</p><small>Biomedical research</small></div></div>
+        <div class="row"><h3>Scientific research</h3><div><p>Expanding knowledge and supporting evidence-based practice.</p><small>Scientific inquiry</small></div></div>
+        <div class="row"><h3>New scientific knowledge</h3><div><p>Curiosity-driven exploration across pharmaceutical and life sciences.</p><small>Exploration</small></div></div>
+      </div>
+    </section>
+
+    <section id="beyond">
+      <h2>Beyond class</h2>
+      <p class="sub">What I do outside lectures.</p>
+      <div class="cols">
+        <div class="item"><h3>Sports</h3><p>University and inter-department sports, for fitness and team spirit.</p></div>
+        <div class="item"><h3>Reading</h3><p>Scientific, pharmaceutical and general books.</p></div>
+        <div class="item"><h3>Creative and story writing</h3><p>Writing to build imagination and communication.</p></div>
+        <div class="item"><h3>Debating</h3><p>Practising public speaking, argument and critical thinking.</p></div>
+        <div class="item"><h3>Academic and cultural events</h3><p>University programmes and student-led initiatives.</p></div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <h2>Future goals</h2>
+      <p class="sub">Where I am heading.</p>
+      <div class="rows">
+        <div class="row"><h3>Become a research scientist</h3><p>Build a career in pharmaceutical science and innovation.</p></div>
+        <div class="row"><h3>Study abroad</h3><p>Pursue higher education at an internationally recognised university.</p></div>
+        <div class="row"><h3>International research</h3><p>Collaborate on global projects in pharmaceutical science.</p></div>
+        <div class="row"><h3>Improve healthcare</h3><p>Contribute to pharmaceutical advances through research and development.</p></div>
+      </div>
+      <p class="goal">Research and studying abroad are at the heart of what I want to do next.</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p class="sub">For academic collaboration, questions or feedback.</p>
+      <p><a class="big" href="mailto:awasib104@gmail.com">awasib104@gmail.com</a></p>
+      <p>Phone or WhatsApp: <a href="tel:01819031591">01819031591</a></p>
+      <p>Facebook: <a href="https://www.facebook.com/share/18e8j7ZvCG/" target="_blank" rel="noopener">Wasib on Facebook</a></p>
+      <p>Dhaka, Bangladesh</p>
+    </section>
+
+    <footer>© Wasib · Manarat International University, Dhaka</footer>
+  </div>
+</main>
+
+</body>
+</html>
